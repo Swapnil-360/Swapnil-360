@@ -77,12 +77,12 @@ Building end-to-end web platforms, mobile applications, and AI-powered tools—f
 ## Education & Experience
 
 ### Education
-- **B.Sc. in Computer Science & Engineering (CSE)** — **Bangladesh University of Business and Technology (BUBT)** (`Intake 51 · Expected 2026`)
+- **B.Sc. in Computer Science & Engineering (CSE)** — **Bangladesh University of Business and Technology (BUBT)** *(Intake 51 · Expected 2026)*
 
 ### Experience & Leadership
-- **Software Developer Intern** — **[WeTrainEducation & Tech OPC](https://www.wetraineducation.com/)** (`Nov 2026 – Jan 2027`) — 3-month software development internship building educational web & software solutions.
-- **Founder** — **[Pockit (Pocket Kit)](https://pockit-backend-eppq.onrender.com/)** & **[Edu51Portal (`Edu51five`)](https://edu51portal.live)** — End-to-end architecture, mobile apps, FastAPI ML services, and student portals.
-- **Co-Founder** — **[OpusGenAi](https://opusgenai.com)** — Generative AI web platform (`TypeScript`).
+- **Software Developer Intern** — **[WeTrainEducation & Tech OPC](https://www.wetraineducation.com/)** *(Nov 2026 – Jan 2027)* — 3-month software development internship building educational web and software solutions.
+- **Founder** — **[Pockit (Pocket Kit)](https://pockit-backend-eppq.onrender.com/)** & **[Edu51Portal (Edu51five)](https://edu51portal.live)** — End-to-end architecture, mobile apps, FastAPI ML services, and student portals.
+- **Co-Founder** — **[OpusGenAi](https://opusgenai.com)** — Generative AI web platform built with TypeScript.
 - **Media & Publication Secretary** — **BASIS Club, BUBT** — Led media, design, and publication initiatives for university tech and software events.
 
 ---
@@ -90,8 +90,10 @@ Building end-to-end web platforms, mobile applications, and AI-powered tools—f
 ## GitHub Activity
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Swapnil-360&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Swapnil's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swapnil-360&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Swapnil's Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swapnil-360&theme=tokyonight" alt="Swapnil's GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Swapnil-360&theme=tokyonight" alt="Swapnil's Top Languages" />
+  <br/>
+  <img height="165" src="https://streak-stats.demolab.com?user=Swapnil-360&theme=tokyonight&hide_border=true" alt="Swapnil's GitHub Streak" />
 </div>
 
 ---
