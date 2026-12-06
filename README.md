@@ -26,7 +26,7 @@ Building end-to-end web platforms, mobile applications, and AI-powered tools—f
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Pockit** | Bilingual student money & financial risk coach with a 22-feature ML risk classifier, Gemini AI advisor, mobile app, and admin panel. | `React Native (Expo)` · `TypeScript` · `FastAPI` · `Python` · `Supabase` | [GitHub](https://github.com/Swapnil-360/pockit-student-finance) |
+| **Pockit (*Pocket Kit*)** | Bilingual student expense tracker & financial risk coach (`v2.1.2`) with a 24-feature ML risk classifier, Gemini Smart Coach, What-If simulator, mobile APK, and admin console. | `React Native (Expo)` · `TypeScript` · `FastAPI` · `Python` · `Supabase` | [GitHub](https://github.com/Swapnil-360/pockit-student-finance) · [Download APK](https://pockit-backend-eppq.onrender.com/download) |
 | **Mikasa (`personal-ai-assistant`)** | Personal AI Operating System & autonomous companion built for daily workflows and automation. | `JavaScript` · AI Agents | [GitHub](https://github.com/Swapnil-360/personal-ai-assistant) |
 | **OpusGenAi** | Generative AI web application and platform. | `TypeScript` | [GitHub](https://github.com/Swapnil-360/OpusGenAi) · [Live](https://opusgenai.com) |
 | **Edu51Portal** | Web portal built for educational workflows and student/academic access. | `TypeScript` | [GitHub](https://github.com/Swapnil-360/Edu51Portal) · [Live](https://edu51portal.live) |
@@ -76,9 +76,14 @@ Building end-to-end web platforms, mobile applications, and AI-powered tools—f
 
 ## Education & Experience
 
-<!-- TODO: Fill in your university, degree, and any internships or achievements -->
-- **B.Sc. in Computer Science & Engineering** — *[Your University Name]* (`Expected 20XX`)
-- **Experience / Achievements:** *[Add internships, freelance projects, or hackathon/competition highlights]*
+### Education
+- **B.Sc. in Computer Science & Engineering (CSE)** — **Bangladesh University of Business and Technology (BUBT)** (`Intake 51 · Expected 2026`)
+
+### Experience & Leadership
+- **Software Developer Intern** — **[WeTrainEducation & Tech OPC](https://www.wetraineducation.com/)** (`Nov 2026 – Jan 2027`) — 3-month software development internship building educational web & software solutions.
+- **Founder** — **[Pockit (Pocket Kit)](https://pockit-backend-eppq.onrender.com/)** & **[Edu51Portal (`Edu51five`)](https://edu51portal.live)** — End-to-end architecture, mobile apps, FastAPI ML services, and student portals.
+- **Co-Founder** — **[OpusGenAi](https://opusgenai.com)** — Generative AI web platform (`TypeScript`).
+- **Media & Publication Secretary** — **BASIS Club, BUBT** — Led media, design, and publication initiatives for university tech and software events.
 
 ---
 
